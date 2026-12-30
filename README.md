@@ -37,3 +37,29 @@ Active Directory Users and Computers, DNS basics, user and group management, OUs
 - DHCP server role
 - Group Policy (screen lock policy)
 - Backup and restore practice
+
+## Screenshots
+
+Client joined to the corp.local domain:
+
+![Client joined to the domain](screenshots/client-domain-joined.jpg)
+
+IT organizational unit:
+
+![IT OU](screenshots/it-ou.jpg)
+
+HR organizational unit:
+
+![HR OU](screenshots/hr-ou.jpg)
+
+Sales organizational unit:
+
+![Sales OU](screenshots/sales-ou.jpg)
+
+DNS Manager on the domain controller:
+
+![DNS Manager](screenshots/dns-manager.jpg)
+
+Shared folder permissions:
+
+![Share permissions](screenshots/share-permissions.jpg)
